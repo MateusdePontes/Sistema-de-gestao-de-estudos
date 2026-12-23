@@ -61,9 +61,3 @@ Exemplo (bash):
 ### Resposta da API
 
 ![Estatísticas retornadas pela API](docs/estatisticas.png)
-
-## Próximos passos
-
-- Editar e excluir sessões
-- Testes de integração
-- Melhorar a tela web
