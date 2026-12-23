@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestão de Estudos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>📚 Gestão de Estudos</h1>
+<p id="erro" role="alert"></p>
+
+<section id="login">
+  <h2>Entrar ou criar conta</h2>
+  <form id="conta">
+    <input name="login" placeholder="Usuário (minúsculas)" pattern="[a-z0-9_]{3,30}" autocomplete="username" required>
+    <input name="senha" type="password" placeholder="Senha (8+ caracteres)" minlength="8" maxlength="64" autocomplete="current-password" required>
+    <button value="entrar">Entrar</button>
+    <button value="criar">Criar conta</button>
+  </form>
+</section>
+
+<main id="app" hidden>
+<button id="sair">Sair</button>
+
+<section>
+  <h2>Nova meta</h2>
+  <form id="nova">
+    <input name="materia" placeholder="Matéria" maxlength="60" required>
+    <input name="horas" type="number" min="1" max="1000" placeholder="Horas" required>
+    <input name="prazo" type="date" aria-label="Prazo" required>
+    <button>Criar</button>
+  </form>
+</section>
+
+<section>
+  <h2>Estatísticas</h2>
+  <p id="stats">Carregando...</p>
+</section>
+
+<h2>Minhas metas</h2>
+<ul id="metas"></ul>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
